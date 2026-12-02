@@ -11,6 +11,7 @@
 # null), except do ({ok, code, out, err}) and run (meant for a terminal tab: it
 # runs a sign-in or install attached to the terminal and waits for Enter).
 # Python 3.8+, standard library only; Linux, macOS and Windows.
+import sys as _o9k_sys; _o9k_sys.stdout.reconfigure(encoding="utf-8")  # Windows: stdout defaults to cp1252
 import glob, json, os, re, shlex, shutil, subprocess, sys, textwrap, time
 from concurrent.futures import ThreadPoolExecutor
 

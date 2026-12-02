@@ -35,6 +35,7 @@
 # Adding a harness: write read_<name>(path) returning (messages, context, meta,
 # controls) in that shape, and put it in ADAPTERS under the name the view passes
 # (an agent's `app`). save_image() and file_card() are there for any of them.
+import sys as _o9k_sys; _o9k_sys.stdout.reconfigure(encoding="utf-8")  # Windows: stdout defaults to cp1252
 import base64, hashlib, json, os, pickle, re, shutil, sys, time
 
 MEDIA = None  # (folder on disk, the same as image() wants it), from argv

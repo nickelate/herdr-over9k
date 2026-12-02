@@ -14,6 +14,7 @@
 # commands it ran; tools: every tool call; done: when its last step was (the
 # time worked is done - at); tokens: what the agent wrote (output tokens, each
 # message once: its blocks repeat its usage; the largest count is the final one).
+import sys as _o9k_sys; _o9k_sys.stdout.reconfigure(encoding="utf-8")  # Windows: stdout defaults to cp1252
 import json, os, sys
 
 SKIP = ("<command-", "<local-command", "<system-reminder", "<task-notification", "<bash-", "Caveat:", "[Request interrupted")

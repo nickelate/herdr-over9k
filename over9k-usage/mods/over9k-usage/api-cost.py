@@ -8,6 +8,7 @@
 # the computer whose Claude it is; prints nothing unless that Claude is billed by use
 # (claude.json, saved by Over9k's status line). Parsed files are kept in a cache, so a
 # refresh is cheap.
+import sys as _o9k_sys; _o9k_sys.stdout.reconfigure(encoding="utf-8")  # Windows: stdout defaults to cp1252
 import datetime, json, os, re, sys
 
 DAYS = 30

@@ -11,6 +11,7 @@
 # line saves ({model, id, effort, agent, context, lastAt, conversation, title});
 # context stays null: agy keeps it in a form that can't be read. Python 3,
 # standard library (sqlite3).
+import sys as _o9k_sys; _o9k_sys.stdout.reconfigure(encoding="utf-8")  # Windows: stdout defaults to cp1252
 import json, os, re, sqlite3, subprocess, sys, time
 
 HOME = os.path.expanduser("~/.gemini/antigravity-cli")

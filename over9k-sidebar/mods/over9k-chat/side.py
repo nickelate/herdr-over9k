@@ -4,6 +4,7 @@
 #   side.py <keycode>   prints 1 if that exact key (e.g. 54, right Cmd) is down, else 0.
 # The system's keyboard state keeps left and right apart (device-dependent flags);
 # read with ctypes, nothing to install.
+import sys as _o9k_sys; _o9k_sys.stdout.reconfigure(encoding="utf-8")  # Windows: stdout defaults to cp1252
 import ctypes, ctypes.util, sys
 
 # macOS keycode of a modifier -> its device-dependent flag bit.

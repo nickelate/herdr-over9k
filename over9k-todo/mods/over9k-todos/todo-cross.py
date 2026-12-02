@@ -13,6 +13,7 @@
 # file with checkboxes, else "- x" <-> "- ~~x~~". Nothing else in the file
 # changes; no file, or no such line: nothing happens. Used by the panel and
 # by `todo done` / `todo undo`.
+import sys as _o9k_sys; _o9k_sys.stdout.reconfigure(encoding="utf-8")  # Windows: stdout defaults to cp1252
 import os, re, shutil, subprocess, sys
 
 NAMES = ["TODO.md", "todo.md", "Todo.md", "TODO", "TODO.txt", "docs/TODO.md"]
